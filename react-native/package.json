@@ -23,7 +23,7 @@
     "preset": "react-native"
   },
   "resolutions": {
-    "tar": "8.0.2",
+    "tar": "8.1.8",
     "cross-spawn": "7.1.2"
   }
 }
