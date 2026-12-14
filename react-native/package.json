@@ -21,5 +21,9 @@
   },
   "jest": {
     "preset": "react-native"
+  },
+  "resolutions": {
+    "tar": "8.0.2",
+    "cross-spawn": "7.1.2"
   }
 }
